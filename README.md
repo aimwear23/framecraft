@@ -157,12 +157,6 @@ npm install     # jsdom, only for the tests
 npm test
 ```
 
-## Credits
-
-Inspired by [givemotion](https://github.com/givemotion/givemotion) by Leonardo Grigorio (MIT), which showed how well
-agents make videos when a video is a web page. framecraft is a separate, smaller project written from scratch with
-its own engine, API and guides.
-
 ## License
 
-MIT © 2026 Harishnee M
+MIT © 2026 
